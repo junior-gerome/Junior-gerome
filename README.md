@@ -32,9 +32,9 @@ I enjoy designing and developing web applications, learning software engineering
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="https://skillicons.dev/icons?i=java,ts,js,html,css" alt="Programming languages" />
-\</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=java,ts,js,html,css" alt="Programming languages" />
+</p>
 
 ### Backend Development
 
