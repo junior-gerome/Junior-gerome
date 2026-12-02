@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Cameroon-blue" alt="Location: Cameroon" />
+  <img src="https://img.shields.io/badge/Location-Cameroon-blue" alt="Location: Douala/Cameroon" />
   <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-2ea44f" alt="Focus: Full Stack Development" />
 </p>
 
