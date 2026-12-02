@@ -38,9 +38,9 @@ I enjoy designing and developing web applications, learning software engineering
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven,gradle](https://skillicons.dev/icons?i=spring,maven,gradle)" alt="Backend technologies" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=spring,maven,gradle](https://skillicons.dev/icons?i=spring,maven,gradle)" alt="Backend technologies" />
+</p>
 
 - Java
 - Spring Boot
@@ -52,9 +52,9 @@ I enjoy designing and developing web applications, learning software engineering
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=angular,typescript,javascript,tailwind,html,css,sass](https://skillicons.dev/icons?i=angular,typescript,javascript,tailwind,html,css,sass)" alt="Frontend technologies" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=angular,typescript,javascript,tailwind,html,css,sass](https://skillicons.dev/icons?i=angular,typescript,javascript,tailwind,html,css,sass)" alt="Frontend technologies" />
+</p>
 
 - Angular
 - TypeScript and JavaScript
@@ -64,9 +64,9 @@ I enjoy designing and developing web applications, learning software engineering
 
 ### Databases and Data
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,redis](https://skillicons.dev/icons?i=mysql,redis)" alt="Databases" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=mysql,redis](https://skillicons.dev/icons?i=mysql,redis)" alt="Databases" />
+</p>
 
 - MySQL
 - Redis (basics and practical use)
@@ -75,9 +75,9 @@ I enjoy designing and developing web applications, learning software engineering
 
 ### Tools and Development Environment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode,idea,postman,linux](https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode,idea,postman,linux)" alt="Development tools" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode,idea,postman,linux](https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode,idea,postman,linux)" alt="Development tools" />
+</p>
 
 - Git, GitHub and GitLab
 - Docker
